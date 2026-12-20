@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "zeeshanabid-protfolio.vercel.app"
+        }
+      ],
+      "destination": "https://zeeshanabid-portfolio.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
