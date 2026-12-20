@@ -19,6 +19,10 @@ const App = () => {
   }, []);
   useEffect(() => {
     if (viewCV) document.getElementById("cv")?.focus();
+    else if (window.location.hash) {
+      const id = window.location.hash.slice(1);
+      document.getElementById(id === "skills" ? "skill" : id)?.scrollIntoView({ behavior: "instant" });
+    }
   }, [viewCV]);
 
   if (viewCV) return (

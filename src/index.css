@@ -56,7 +56,7 @@ html, body {
  .menu-toggle {display:none}
  .desktop-links {display:flex;align-items:center;gap:clamp(18px,2.3vw,38px)}
  .desktop-links a {border:0;font-size:15px;font-weight:600;line-height:22px;padding:10px 0;color:black}
- .desktop-links a:hover,.desktop-links a[aria-current] {color:black;text-decoration:underline;text-underline-offset:6px}
+ .desktop-links a:hover,.desktop-links a:focus-visible {color:black;text-decoration:underline;text-underline-offset:6px}
 }
 @media(min-width:768px) and (max-width:1023px) {
  .desktop-links {gap:clamp(12px,2vw,20px)}
@@ -86,9 +86,12 @@ html, body {
 }
 .mobile-panel::-webkit-scrollbar {display:none}
 .mobile-panel::backdrop {background:transparent;backdrop-filter:none}
-.mobile-panel a[aria-current] {border-color:black}
 .action.contact-submit {min-width: 154px}
 .action.contact-submit:disabled {background:black;color:white;opacity:1;cursor:progress;transition:none}
 .send-spinner {width:16px;height:16px;border:2px solid white;border-right-color:transparent;border-radius:50%;animation:send-spin .7s linear infinite}
 @keyframes send-spin {to {transform:rotate(360deg)}}
 @media (prefers-reduced-motion: reduce){.send-spinner{animation:none}}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}

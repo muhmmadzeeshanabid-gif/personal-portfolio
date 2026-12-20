@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import { NAV_LINKS } from "./navigation";
 
 
-export default function MobileMenu({ activeLink, onLinkClick, onToggleMenu }) {
+export default function MobileMenu({ onLinkClick, onToggleMenu }) {
   const panel = useRef(null);
   useEffect(() => {
     const modal = panel.current;
@@ -31,10 +31,10 @@ export default function MobileMenu({ activeLink, onLinkClick, onToggleMenu }) {
           </button>
         </div>
         <div className="my-auto py-2">
-          {["#about","#skills","#projects","#experience","#contact"].map(href => (
-            <a key={href} href={href} aria-current={activeLink===href?"location":undefined}
+          {["#about","#skill","#projects","#experience","#contact"].map(href => (
+            <a key={href} href={href}
               className="flex min-h-[clamp(44px,5.9dvh,58px)] items-center justify-start text-left border-b border-zinc-200 text-base font-bold hover:bg-zinc-50"
-              onClick={e=>{ e.preventDefault(); panel.current.close(); onLinkClick(href); }}>
+              onClick={() => { panel.current.close(); onLinkClick(); }}>
               {NAV_LINKS.find(link=>link.href===href).text}
             </a>
           ))}

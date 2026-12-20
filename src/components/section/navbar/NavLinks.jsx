@@ -3,7 +3,7 @@ import Link from "../../common/Link";
 
 import { NAV_LINKS } from "./navigation";
 
-const NavLinks = ({ activeLink, onLinkClick, className = "" }) => {
+const NavLinks = ({ onLinkClick, className = "" }) => {
   return (
     <div className={className}>
       {NAV_LINKS.map((link) => (
@@ -11,7 +11,6 @@ const NavLinks = ({ activeLink, onLinkClick, className = "" }) => {
           key={link.href}
           href={link.href}
           text={link.text}
-          isActive={activeLink === link.href}
           onClick={onLinkClick}
         />
       ))}
