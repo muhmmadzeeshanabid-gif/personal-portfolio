@@ -19,13 +19,13 @@ const SuccessModal = ({ onClose }) => {
             ></path>
           </svg>
         </div>
-        <h3 className="text-2xl font-bold">Message Sent!</h3>
+        <h3 className="text-2xl font-bold">Message submitted</h3>
         <p className="text-zinc-600">
-          Thank you for reaching out. I'll get back to you soon.
+          Thanks for getting in touch. The email service accepted your message.
         </p>
         <button
           onClick={onClose}
-          className="w-full py-3 bg-black text-white font-bold rounded-lg hover:bg-zinc-800 transition-colors"
+          className="w-full action"
         >
           Awesome!
         </button>

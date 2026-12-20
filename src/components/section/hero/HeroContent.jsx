@@ -8,10 +8,8 @@ const HeroContent = () => {
       <HeroTitle />
 
       <p className="text-p2 text-zinc-500 max-w-xl">
-        I'm Zeeshan, a passionate front-end developer. I started my journey in
-        2025 at Droidor. I specialize in building responsive user interfaces
-        using React, Next.js, TypeScript, and Tailwind CSS, with deep expertise in
-        REST API integrations, AI APIs, and modern backends like Firebase & Supabase.
+        I build responsive, user-friendly web applications with React, Next.js and TypeScript.
+        My work includes AI-powered applications, multilingual platforms and e-commerce experiences.
       </p>
 
       <HeroSocialLinks />

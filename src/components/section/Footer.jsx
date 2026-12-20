@@ -1,35 +1,21 @@
-import React from "react";
+import Brand from "./navbar/Brand";
 
-const Footer = () => {
-  const currentYear = new Date().getFullYear();
-
+export default function Footer() {
   return (
-    <footer className="bg-primary-black text-primary-white py-8 sm:py-12 border-t border-zinc-800">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-4 sm:gap-8 text-center md:text-left">
-          {/* Left side - Logo/Brand */}
-          <div className="flex items-center gap-1 select-none">
-            <span className="text-base sm:text-lg md:text-xl font-extrabold text-white font-sora flex items-center">
-              <span className="text-white font-extrabold">&lt;</span>
-              <span className="bg-white text-black px-1.5 sm:px-2.5 py-0.5 mx-0.5 sm:mx-1 rounded-sm transform -skew-x-6 inline-block font-extrabold shadow-sm">
-                <span className="inline-block transform skew-x-6">Zeeshan</span>
-              </span>
-              <span className="text-white font-mono font-bold">.Dev</span>
-              <span className="text-white font-extrabold"> /&gt;</span>
-            </span>
+    <footer className="bg-black text-white">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div className="flex flex-wrap items-center justify-between gap-6 py-8">
+          <div className="invert"><Brand /></div>
+          <div className="flex items-center gap-5 sm:gap-8 text-sm font-medium">
+            <a className="hover:underline" href="https://github.com/muhmmadzeeshanabid-gif" target="_blank" rel="noreferrer">GitHub <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" className="inline-block" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 19L19 5M6 5h13v13"/></svg></a>
+            <a className="hover:underline" href="https://www.linkedin.com/in/muhammad-zeeshan-abid-205185385/" target="_blank" rel="noreferrer">LinkedIn <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" className="inline-block" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 19L19 5M6 5h13v13"/></svg></a>
           </div>
-
-          {/* Right side - Credits */}
-          <div className="text-center md:text-right space-y-1">
-            <p className="text-zinc-400 text-xs sm:text-sm md:text-base">
-              @ 2025-{currentYear}{" "}
-              <span className="text-white font-semibold">Zeeshan Abid</span>
-            </p>
-          </div>
+        </div>
+        <div className="flex items-center justify-between border-t border-zinc-800 py-5 text-xs sm:text-sm text-zinc-400">
+          <span>© {new Date().getFullYear()} Zeeshan Abid</span>
+          <a className="text-white py-2" href="#top">Back to top ↑</a>
         </div>
       </div>
     </footer>
   );
-};
-
-export default Footer;
+}

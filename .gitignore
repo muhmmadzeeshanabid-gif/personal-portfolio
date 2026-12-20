@@ -29,3 +29,8 @@ image copy.png
 src/assets/projects/image.png
 src/assets/projects/image_copy.png
 Zeeshan_CV (*).pdf
+
+.env*
+
+client_secret*.json
+credentials.json

@@ -4,9 +4,9 @@ import linkedinIcon from "../../../assets/socialicon/linkedin.svg";
 import githubIcon from "../../../assets/socialicon/icons8-github.svg";
 
 const ICON_CLASS =
-  "w-6 h-6 transition-all group-hover:filter group-hover:invert";
+  "brightness-0";
 const LINK_CLASS =
-  "group w-12 h-12 flex items-center justify-center border-2 border-primary-black rounded-btn transition-all bg-primary-white text-primary-black hover:bg-primary-black hover:text-primary-white";
+  "action action-icon";
 
 const HeroSocialLinks = () => {
   return (

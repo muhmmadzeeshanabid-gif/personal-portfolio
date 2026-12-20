@@ -5,17 +5,16 @@ const About = () => {
   return (
     <section id="about" className="py-20 bg-primary-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col lg:flex-row items-center lg:items-start gap-8 lg:gap-24">
+        <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-24">
           <div className="relative w-full max-w-[500px] flex-shrink-0 flex flex-col items-center lg:items-start">
-            <div className="border-2 border-primary-black pt-6 px-6 rounded-2xl bg-primary-white shadow-xl relative z-10 overflow-hidden flex items-end">
+            <div className="border-2 border-primary-black p-3 rounded-2xl bg-primary-white shadow-xl relative z-10 overflow-hidden flex items-end">
               <img
                 src={aboutMeImg}
-                alt="Zeeshan - Full Stack Developer"
+                alt="Zeeshan Abid, frontend developer"
                 className="w-full h-auto max-h-[420px] object-contain grayscale"
               />
             </div>
 
-            <div className="w-8 h-1 bg-sky-400 mt-12 lg:hidden"></div>
           </div>
 
           <div className="flex-1 space-y-8 relative pt-4 lg:pt-0">
@@ -23,27 +22,11 @@ const About = () => {
               About <span className="font-extrabold">Me</span>
             </h2>
 
-            <div className="space-y-6 text-zinc-500 text-sm md:text-base leading-relaxed">
-              <p>
-                I'm a passionate, self-taught front-end developer focused on
-                creating modern, responsive, and visually appealing user
-                interfaces. I care deeply about user experience, pixel-perfect
-                design, and writing clean, high-performance code.
-              </p>
-              <p>
-                My development journey began in 2025 at Droidor, where I stepped
-                into the world of web development. Since then, I've built strong
-                expertise in HTML, CSS, JavaScript (ES6+), TypeScript, React, Next.js,
-                and Tailwind CSS, specializing in seamless API integrations (RESTful,
-                serverless endpoints, Gemini AI API, Stripe payments) and modern backends
-                like Firebase and Supabase.
-              </p>
-              <p>
-                When I'm not coding, I love exploring startup journeys, staying
-                active in the tech community, and discovering new ideas that
-                inspire me. You can connect with me on GitHub or follow me for
-                more tech content.
-              </p>
+            <div className="space-y-6 text-zinc-600 text-sm md:text-base leading-relaxed">
+              <p>I’m Zeeshan Abid, a self-taught frontend developer based in Lahore, Pakistan, who enjoys turning ideas into responsive and intuitive web applications.</p>
+              <p>My professional journey began in 2025 at Droidor, where I completed a one-year frontend development internship. Working on a real client project helped me gain practical experience in building reusable React components, integrating APIs, and developing authentication and checkout flows.</p>
+              <p>Since then, I’ve built projects ranging from AI-powered applications to multilingual websites, with a focus on clean code and user experience.</p>
+              <p>I’m currently pursuing a <strong className="font-semibold text-black">Bachelor of Science in Computer Science (BSCS)</strong> at Virtual University of Pakistan.</p>
             </div>
           </div>
         </div>

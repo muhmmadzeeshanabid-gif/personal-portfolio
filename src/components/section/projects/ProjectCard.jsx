@@ -15,6 +15,7 @@ const ProjectCard = ({ project, reverse }) => {
         >
           <img
             src={project.image}
+            loading="lazy" decoding="async"
             alt={project.title}
             className={`w-full h-full ${
               project.imageFit === "contain" ? "object-contain" : "object-cover"
@@ -63,12 +64,12 @@ const ProjectCard = ({ project, reverse }) => {
               href={project.link}
               target="_blank"
               rel="noreferrer noopener"
-              className="group inline-flex items-center gap-2 text-sm md:text-base font-semibold border-2 border-zinc-700 bg-transparent hover:bg-zinc-500 hover:border-zinc-500 hover:text-white px-5 py-2.5 rounded-btn transition-all duration-200 text-zinc-300 shadow-md cursor-pointer"
+              className="action action-light"
             >
               <img
                 src={linkIcon}
-                alt="Live Demo"
-                className="w-4 h-4 md:w-5 md:h-5 filter invert"
+                alt=""
+                className="w-4 h-4 md:w-5 md:h-5 brightness-0"
               />
               Live Demo
             </a>
@@ -78,12 +79,12 @@ const ProjectCard = ({ project, reverse }) => {
               href={project.github}
               target="_blank"
               rel="noreferrer noopener"
-              className="group inline-flex items-center gap-2 text-sm md:text-base font-semibold border-2 border-zinc-700 bg-transparent hover:bg-zinc-500 hover:border-zinc-500 hover:text-white px-5 py-2.5 rounded-btn transition-all duration-200 text-zinc-300 shadow-md cursor-pointer"
+              className="action action-light"
             >
               <img
                 src={githubIcon}
-                alt="GitHub"
-                className="w-4 h-4 md:w-5 md:h-5 filter invert"
+                alt=""
+                className="w-4 h-4 md:w-5 md:h-5 brightness-0"
               />
               GitHub
             </a>

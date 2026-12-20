@@ -27,7 +27,7 @@ const Projects = () => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-center text-h2 tracking-tight font-normal mb-16">
-          My <span className="font-extrabold">Projects</span>
+          {showAll ? "All" : "Featured"} <span className="font-extrabold">Projects</span>
         </h2>
 
         <div className="space-y-24 md:space-y-32">
@@ -45,7 +45,7 @@ const Projects = () => {
             <button
               type="button"
               onClick={handleToggle}
-              className="px-8 py-3.5 text-base font-semibold border-2 border-primary-black rounded-btn transition-all duration-200 bg-primary-black text-primary-white hover:bg-zinc-500 hover:border-zinc-500 shadow-lg cursor-pointer"
+              className="action action-light"
             >
               {showAll ? "Show Less" : "View More"}
             </button>

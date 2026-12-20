@@ -1,12 +1,7 @@
 import React from "react";
 import Link from "../../common/Link";
 
-const NAV_LINKS = [
-  { href: "#about", text: "About Me" },
-  { href: "#skills", text: "Skills" },
-  { href: "#projects", text: "Projects" },
-  { href: "#contact", text: "Contact Me" },
-];
+import { NAV_LINKS } from "./navigation";
 
 const NavLinks = ({ activeLink, onLinkClick, className = "" }) => {
   return (

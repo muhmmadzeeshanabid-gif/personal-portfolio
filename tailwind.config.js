@@ -18,7 +18,7 @@ export default {
         "error-500": "#ef4444",
       },
       fontFamily: {
-        sora: ["Sora", "sans-serif"],
+        sora: ["Sora Variable", "sans-serif"],
       },
       fontSize: {
         display: ["48px", "56px"],

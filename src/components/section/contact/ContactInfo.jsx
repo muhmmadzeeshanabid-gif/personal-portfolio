@@ -9,13 +9,12 @@ const ContactInfo = () => {
           <span className="font-extrabold uppercase text-stroke-responsive">
             talk
           </span>{" "}
-          for{" "}
+          about
           <br />
-          Something special
+          your project
         </h2>
         <p className="text-zinc-500 text-sm md:text-base max-w-lg leading-relaxed">
-          I seek to push the limits of creativity to create high-engaging,
-          user-friendly, and memorable interactive experiences.
+          Have a frontend role or a project in mind? Tell me what you’re building and how I can help.
         </p>
       </div>
 
@@ -26,7 +25,7 @@ const ContactInfo = () => {
           </a>
         </p>
         <p className="text-lg sm:text-xl md:text-2xl font-bold text-primary-black">
-          +92 (321)-6287-487
+          <a href="tel:+923216287487">+92 321 6287487</a>
         </p>
       </div>
     </div>

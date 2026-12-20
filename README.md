@@ -1,16 +1,7 @@
-# React + Vite
+# Zeeshan Abid portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Open Zeeshan-Portfolio-V23.html directly in a browser. On Windows, start-local.cmd serves the included dist folder at http://127.0.0.1:4173/ with Node.js, or opens the standalone HTML if Node is unavailable. Close the terminal to stop. External links and the contact form need internet. The standalone HTML is for visual review. Test email via the local HTTP server or hosted site. A real submission uses Web3Forms.
 
-Currently, two official plugins are available:
+For React development use Node 22.12 or newer, npm ci, then npm run dev. Run npm run build to refresh dist. The standalone HTML is a snapshot. The CV and certificate in public will be publicly accessible if deployed. The existing live site address in the PDF remains unchanged.
+After replacing public/Zeeshan_CV.pdf, regenerate the preview with python scripts/cv-preview.py (Python 3.10+, PyMuPDF) before rebuilding.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.

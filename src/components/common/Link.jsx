@@ -7,6 +7,7 @@ const Link = ({ href, text, className = "", isActive = false, onClick }) => {
   return (
     <a
       href={href}
+      aria-current={isActive ? "location" : undefined}
       className={`${baseClass} ${isActive ? "text-primary-black" : ""} ${className}`}
       onClick={(e) => {
         e.preventDefault();

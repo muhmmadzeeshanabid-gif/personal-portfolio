@@ -5,9 +5,9 @@ import social5 from "../../../assets/socialicon/icons8-github.svg";
 
 const SocialLinks = () => {
   const linkClass =
-    "group w-12 h-12 flex items-center justify-center border-2 border-primary-black rounded-btn transition-all bg-primary-white text-primary-black hover:bg-primary-black hover:text-primary-white";
+    "action action-icon";
   const iconClass =
-    "w-6 h-6 transition-all group-hover:filter group-hover:invert";
+    "brightness-0";
 
   return (
     <div className="flex items-center gap-4">
@@ -17,7 +17,7 @@ const SocialLinks = () => {
         rel="noopener noreferrer"
         className={linkClass}
       >
-        <img src={social5} alt="icon" className={iconClass} />
+        <img src={social5} alt="GitHub" className={iconClass} />
       </a>
       <a
         href="https://www.facebook.com/profile.php?id=61588081470113"

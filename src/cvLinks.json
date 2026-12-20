@@ -1,0 +1,92 @@
+[
+  {
+    "name": "LinkedIn",
+    "url": "https://www.linkedin.com/in/muhammad-zeeshan-abid-205185385/",
+    "style": {
+      "left": "37.8485%",
+      "top": "11.6204%",
+      "width": "7.3592%",
+      "height": "1.5109%"
+    }
+  },
+  {
+    "name": "GitHub",
+    "url": "https://github.com/muhmmadzeeshanabid-gif",
+    "style": {
+      "left": "47.8204%",
+      "top": "11.6204%",
+      "width": "5.6011%",
+      "height": "1.5109%"
+    }
+  },
+  {
+    "name": "Portfolio",
+    "url": "https://zeeshanabid-protfolio.vercel.app/",
+    "style": {
+      "left": "56.0343%",
+      "top": "11.6204%",
+      "width": "8.2382%",
+      "height": "1.5109%"
+    }
+  },
+  {
+    "name": "Kyra AI demo",
+    "url": "https://ai-website-ruby-zeta.vercel.app/",
+    "style": {
+      "left": "27.7944%",
+      "top": "42.6882%",
+      "width": "8.8455%",
+      "height": "1.7562%"
+    }
+  },
+  {
+    "name": "Kyra AI GitHub",
+    "url": "https://github.com/muhmmadzeeshanabid-gif/Kyra-AI",
+    "style": {
+      "left": "38.0838%",
+      "top": "42.6882%",
+      "width": "5.8740%",
+      "height": "1.7562%"
+    }
+  },
+  {
+    "name": "ExploreTECH demo",
+    "url": "https://explore-tech.vercel.app/en",
+    "style": {
+      "left": "21.1581%",
+      "top": "51.6529%",
+      "width": "8.8455%",
+      "height": "1.7562%"
+    }
+  },
+  {
+    "name": "ExploreTECH GitHub",
+    "url": "https://github.com/muhmmadzeeshanabid-gif/ExploreTech",
+    "style": {
+      "left": "31.4474%",
+      "top": "51.6529%",
+      "width": "5.8740%",
+      "height": "1.7562%"
+    }
+  },
+  {
+    "name": "Orin demo",
+    "url": "https://blog-dashboard-indol.vercel.app/",
+    "style": {
+      "left": "23.8319%",
+      "top": "60.6175%",
+      "width": "8.8455%",
+      "height": "1.7562%"
+    }
+  },
+  {
+    "name": "Orin GitHub",
+    "url": "https://github.com/muhmmadzeeshanabid-gif/Orinblog-website",
+    "style": {
+      "left": "34.1212%",
+      "top": "60.6175%",
+      "width": "5.8740%",
+      "height": "1.7562%"
+    }
+  }
+]
