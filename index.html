@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <script>
+      if (location.hostname === "zeeshanabid-protfolio.vercel.app") {
+        const target = new URL(location.href);
+        target.hostname = "zeeshanabid-portfolio.vercel.app";
+        location.replace(target.href);
+      }
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://api.web3forms.com" crossorigin />
